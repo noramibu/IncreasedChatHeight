@@ -24,6 +24,6 @@ side="CLIENT"
 [[dependencies.${neoforge_mod_id}]]
 modId="minecraft"
 type="required"
-versionRange="[${minecraft_minor_version},26.4)"
+versionRange="[${minecraft_minor_version},26.5)"
 ordering="NONE"
 side="CLIENT"
